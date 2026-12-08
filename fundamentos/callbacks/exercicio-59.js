@@ -37,16 +37,16 @@ let tarefaEmAndamento = projetos.flatMap((projeto) => {
         return {
             projeto: projeto.nome,
             tarefa: tarefa.titulo,
-            tarefa: tarefa.status,
+            status: tarefa.status,
             prioridade: tarefa.prioridade
         }
 
-    }).find((tarefa) => {
+    });
 
-        return tarefa.status === "em andamento"
+}).find((tarefa) => {
 
-    });;
+    return tarefa.status === "em andamento"
 
-})
+});;
 
 console.log(tarefaEmAndamento);
